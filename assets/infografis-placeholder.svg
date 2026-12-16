@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <rect width="800" height="1000" fill="#f3eee6"/>
+  <rect x="44" y="44" width="712" height="912" rx="20" fill="#ffffff" stroke="#d9cfc0" stroke-width="3" stroke-dasharray="10 8"/>
+  <circle cx="400" cy="390" r="56" fill="#fbecee"/>
+  <path d="M380 402 L400 374 L420 402 M400 376 L400 418" fill="none" stroke="#9e1b27" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="492" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700" fill="#1a1d24">Gambar Infografis Asli Belum Ditempatkan</text>
+  <text x="400" y="534" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="16" fill="#525866">Simpan file gambar asli Anda (PNG/JPG) dengan nama:</text>
+  <rect x="170" y="556" width="460" height="44" rx="10" fill="#171a21"/>
+  <text x="400" y="584" text-anchor="middle" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="600" fill="#f7e7c4">assets/infografis-persepsi-rupiah.png</text>
+  <text x="400" y="636" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#525866">Setelah file disimpan di folder assets, refresh halaman ini</text>
+  <text x="400" y="660" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="15" fill="#525866">untuk menampilkan gambar asli tanpa perubahan apa pun.</text>
+</svg>

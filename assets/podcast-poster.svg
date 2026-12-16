@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141821"/>
+      <stop offset="60%" stop-color="#221720"/>
+      <stop offset="100%" stop-color="#4e131b"/>
+    </linearGradient>
+    <linearGradient id="mic" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e3bc65"/>
+      <stop offset="100%" stop-color="#a87c24"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#pbg)"/>
+  <circle cx="1050" cy="140" r="240" fill="#a61c28" opacity="0.18"/>
+  <circle cx="220" cy="590" r="210" fill="#c89b3c" opacity="0.10"/>
+
+  <!-- Soundwave bars -->
+  <g fill="#c89b3c" opacity="0.35">
+    <rect x="100" y="470" width="10" height="70" rx="5"/>
+    <rect x="124" y="440" width="10" height="130" rx="5"/>
+    <rect x="148" y="410" width="10" height="190" rx="5"/>
+    <rect x="172" y="455" width="10" height="100" rx="5"/>
+    <rect x="196" y="425" width="10" height="160" rx="5"/>
+    <rect x="220" y="465" width="10" height="80" rx="5"/>
+    <rect x="244" y="435" width="10" height="140" rx="5"/>
+  </g>
+
+  <!-- Badge -->
+  <rect x="96" y="110" width="256" height="40" rx="20" fill="rgba(255,255,255,0.1)"/>
+  <circle cx="122" cy="130" r="6" fill="#e53948"/>
+  <text x="140" y="136" font-family="system-ui, sans-serif" font-size="16" font-weight="700" letter-spacing="1.2" fill="#f7e7c4">VIDEO PODCAST • EPISODE 01</text>
+
+  <!-- Title -->
+  <text x="96" y="230" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#ffffff">Demokrasi, Pemuda, &amp;</text>
+  <text x="96" y="298" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#ffffff">Ruang Publik Digital</text>
+  <text x="96" y="360" font-family="system-ui, sans-serif" font-size="24" fill="#cfd5e2">Obrolan kritis tentang peran mahasiswa menjaga nalar publik &amp; nilai Pancasila.</text>
+
+  <!-- Mic Illustration on right -->
+  <g transform="translate(910, 175)">
+    <circle cx="120" cy="150" r="145" fill="rgba(255,255,255,0.04)" stroke="rgba(227,188,101,0.3)" stroke-width="2"/>
+    <rect x="78" y="45" width="84" height="145" rx="42" fill="url(#mic)"/>
+    <line x1="94" y1="88" x2="146" y2="88" stroke="#1a1d24" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+    <line x1="94" y1="114" x2="146" y2="114" stroke="#1a1d24" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+    <line x1="94" y1="140" x2="146" y2="140" stroke="#1a1d24" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+    <path d="M52 145 C52 200 80 230 120 230 C160 230 188 200 188 145" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+    <line x1="120" y1="230" x2="120" y2="275" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+    <line x1="82" y1="275" x2="158" y2="275" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bottom note -->
+  <rect x="96" y="590" width="660" height="48" rx="10" fill="rgba(0,0,0,0.35)"/>
+  <text x="120" y="620" font-family="system-ui, sans-serif" font-size="16" fill="#e5e9f0">Letakkan file video Anda di assets/podcast-kewarganegaraan.mp4 atau pasang link YouTube</text>
+</svg>

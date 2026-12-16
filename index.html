@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Kewarganegaraan — Profil, Modul Mingguan &amp; Showcase Karya</title>
+  <meta name="description"
+    content="Website portofolio tugas mata kuliah Pendidikan Kewarganegaraan berisi profil diri, profil mata kuliah, modul pertemuan mingguan, showcase karya infografis dan video podcast, serta refleksi keseluruhan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Progress Bar Baca -->
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+  <!-- Navigasi Utama -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand" aria-label="Beranda Portofolio Kewarganegaraan">
+        <span class="brand-emblem" aria-hidden="true">PKn</span>
+        <span class="brand-text">
+          <strong>Portofolio Kewarganegaraan</strong>
+          <small>Civic Education Showcase</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav"
+        aria-label="Buka menu navigasi">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navigasi bagian halaman">
+        <a href="#profil-diri" class="nav-link">Profil Diri</a>
+        <a href="#profil-matkul" class="nav-link">Profil Matkul</a>
+        <a href="#modul-mingguan" class="nav-link">Modul Mingguan</a>
+        <a href="#showcase-karya" class="nav-link">Showcase Karya</a>
+        <a href="#refleksi" class="nav-link nav-cta">Refleksi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Beranda -->
+    <section class="hero" id="beranda">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-grid"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          Tugas Portofolio Digital • Pendidikan Kewarganegaraan
+        </div>
+
+        <h1 class="hero-title">
+          Menjadi Warga Negara yang <em>Kritis</em>, <em>Beretika</em>, dan <em>Partisipatif</em>
+        </h1>
+
+        <p class="hero-subtitle">
+          Dokumentasi perjalanan belajar satu semester pada mata kuliah Pendidikan Kewarganegaraan — merangkum identitas
+          mahasiswa, capaian perkuliahan, catatan modul mingguan, karya infografis &amp; video podcast, hingga refleksi
+          kebangsaan.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#showcase-karya" class="btn btn-primary">Lihat Showcase Karya</a>
+          <a href="#modul-mingguan" class="btn btn-secondary">Jelajahi Modul Mingguan</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. Profil Diri -->
+    <section class="section" id="profil-diri">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">01 / Identitas Penulis</span>
+          <h2 class="section-title">Profil Diri</h2>
+          <p class="section-desc">Informasi singkat mahasiswa penyusun portofolio digital mata kuliah Pendidikan
+            Kewarganegaraan.</p>
+        </div>
+
+        <div class="profile-card reveal">
+          <div class="profile-media">
+            <div class="avatar-frame">
+              <img src="assets/profil-diri.jpg" alt="Foto Profil Muhammad Nugra Rafa Frasetya" id="profilePhoto" />
+            </div>
+            <div class="profile-status">
+              <span class="status-pill">Mahasiswa Aktif</span>
+              <span class="status-pill status-pill-gold">Semester Ganjil 2026/2027</span>
+            </div>
+          </div>
+
+          <div class="profile-body">
+            <div class="profile-heading">
+              <div>
+                <h3 class="profile-name">Muhammad Nugra Rafa Frasetya</h3>
+                <p class="profile-role">Program Studi Sistem Informasi • Fakultas Ilmu Komputer</p>
+              </div>
+              <span class="nim-badge">NIM: 2510102035</span>
+            </div>
+
+            <p class="profile-bio">
+              Saya adalah mahasiswa yang memiliki ketertarikan besar pada pertemuan antara teknologi informasi, literasi
+              digital, dan partisipasi publik. Melalui mata kuliah Pendidikan Kewarganegaraan, saya belajar melihat
+              bagaimana prinsip demokrasi, hak asasi manusia, dan nilai-nilai Pancasila dapat diwujudkan secara nyata di
+              ruang fisik maupun ruang digital.
+            </p>
+
+            <div class="info-grid">
+              <div class="info-box">
+                <span class="info-label">Perguruan Tinggi</span>
+                <strong class="info-value">Universitas Pradita</strong>
+              </div>
+              <div class="info-box">
+                <span class="info-label">Angkatan</span>
+                <strong class="info-value">2025</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Profil Mata Kuliah -->
+    <section class="section section-tinted" id="profil-matkul">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">02 / Deskripsi Akademik</span>
+          <h2 class="section-title">Profil Mata Kuliah</h2>
+          <p class="section-desc">Gambaran umum, tujuan pembelajaran, dan ruang lingkup kajian Pendidikan
+            Kewarganegaraan.</p>
+        </div>
+
+        <div class="course-layout">
+          <article class="course-main card reveal">
+            <div class="course-banner">
+              <div>
+                <span class="course-code">MKU-102 • Mata Kuliah Wajib Umum</span>
+                <h3>Pendidikan Kewarganegaraan</h3>
+              </div>
+              <span class="sks-badge">2 SKS</span>
+            </div>
+
+            <p class="course-summary">
+              Mata kuliah <strong>Pendidikan Kewarganegaraan (Civic Education)</strong> membekali mahasiswa dengan
+              wawasan kebangsaan, kesadaran hukum, pemahaman konstitusi, demokrasi Pancasila, hak asasi manusia, serta
+              ketahanan nasional dalam menghadapi tantangan global dan era transformasi digital.
+            </p>
+
+            <h4 class="sub-heading">Capaian Pembelajaran Mata Kuliah (CPMK)</h4>
+            <ul class="cpmk-list">
+              <li>
+                <span class="cpmk-num">01</span>
+                <div>
+                  <strong>Identitas &amp; Integrasi Nasional</strong>
+                  <p>Mampu menganalisis jati diri bangsa Indonesia serta faktor perekat persatuan di tengah keberagaman.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="cpmk-num">02</span>
+                <div>
+                  <strong>Konstitusi, Hak &amp; Kewajiban</strong>
+                  <p>Memahami kedudukan UUD NRI Tahun 1945 serta keseimbangan hak dan kewajiban sebagai warga negara.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="cpmk-num">03</span>
+                <div>
+                  <strong>Demokrasi, Negara Hukum &amp; HAM</strong>
+                  <p>Mengevaluasi praktik demokrasi konstitusional, supremasi hukum, dan perlindungan hak asasi manusia.
+                  </p>
+                </div>
+              </li>
+              <li>
+                <span class="cpmk-num">04</span>
+                <div>
+                  <strong>Wawasan Nusantara &amp; Bela Negara</strong>
+                  <p>Mengaktualisasikan sikap bela negara dan kewarganegaraan digital yang bertanggung jawab melalui
+                    karya nyata.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <aside class="course-sidebar reveal">
+            <div class="card focus-card">
+              <h4>Komponen Penilaian</h4>
+              <div class="weight-bars">
+                <div class="weight-item">
+                  <div class="weight-label"><span>AF 1</span><span>20.00%</span></div>
+                  <div class="bar"><span style="width: 20%"></span></div>
+                </div>
+                <div class="weight-item">
+                  <div class="weight-label"><span>AF 2</span><span>20.00%</span></div>
+                  <div class="bar"><span style="width: 20%"></span></div>
+                </div>
+                <div class="weight-item">
+                  <div class="weight-label"><span>AF 3</span><span>20.00%</span></div>
+                  <div class="bar"><span style="width: 20%"></span></div>
+                </div>
+                <div class="weight-item">
+                  <div class="weight-label"><span>AF 4</span><span>20.00%</span></div>
+                  <div class="bar"><span style="width: 20%"></span></div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Materi Kuliah / Modul Mingguan -->
+    <section class="section" id="modul-mingguan">
+      <div class="container">
+        <div class="topics-header-split">
+          <div class="section-header">
+            <span class="section-eyebrow">03 • Pokok Bahasan</span>
+            <h2 class="section-title">Materi Kuliah</h2>
+          </div>
+          <p class="section-desc topics-header-desc">
+            Klik salah satu topik di bawah untuk membaca tujuan pembelajaran, ringkasan materi, dan poin penting.
+          </p>
+        </div>
+
+        <!-- Daftar Materi Kuliah (Diisi oleh script.js) -->
+        <div class="topics-list reveal" id="modulesList" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 4. Showcase Karya -->
+    <section class="section section-tinted" id="showcase-karya">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">04 / Produk Kreatif</span>
+          <h2 class="section-title">Showcase Karya</h2>
+          <p class="section-desc">Implementasi nilai kewarganegaraan dalam bentuk karya visual (infografis), diskusi
+            audio-visual (video podcast), dan laporan penelitian ilmiah.</p>
+        </div>
+
+        <div class="showcase-tabs reveal" role="tablist" aria-label="Filter kategori karya">
+          <button type="button" class="pill active" data-work-filter="all">Semua Karya</button>
+          <button type="button" class="pill" data-work-filter="infografis">Tugas Infografis</button>
+          <button type="button" class="pill" data-work-filter="podcast">Video Podcast</button>
+          <button type="button" class="pill" data-work-filter="laporan">Laporan Penelitian</button>
+        </div>
+
+        <div class="showcase-grid">
+          <!-- Karya 1: Tugas Infografis -->
+          <article class="work-card card reveal" data-work-type="infografis">
+            <div class="work-header">
+              <span class="work-badge badge-crimson">Tugas Infografis</span>
+              <span class="work-week">Proyek Kelompok • Survei 50 Responden</span>
+            </div>
+
+            <div class="infographic-preview" id="infographicTrigger" role="button" tabindex="0"
+              aria-label="Perbesar pratinjau infografis">
+              <img src="assets/infografis-persepsi-rupiah.png"
+                onerror="this.onerror=null;this.src='assets/infografis-placeholder.svg';"
+                alt="Infografis Persepsi Masyarakat Terhadap Anjloknya Rupiah dan Pengaruh Terhadap Kepercayaan Pada Pemerintah"
+                id="infographicImage" />
+              <div class="preview-overlay">
+                <span>Klik untuk Perbesar Infografis</span>
+              </div>
+            </div>
+
+            <div class="work-body">
+              <h3>Persepsi Masyarakat Terhadap Anjloknya Rupiah &amp; Pengaruh Terhadap Kepercayaan Pada Pemerintah</h3>
+              <p>
+                Infografis hasil penelitian metode campuran (kualitatif &amp; kuantitatif) terhadap 50 responden
+                menggunakan kuesioner dan <em>purposive sampling</em>. Hasilnya menunjukkan 94% responden mengetahui
+                pelemahan rupiah, 80% merasakan kenaikan harga, 72% mengalami penurunan daya beli, dan 72% menyatakan
+                kepercayaan terhadap pemerintah menurun—dengan harapan utama pada pengendalian harga (90%), transparansi
+                informasi (90%), dan bantuan masyarakat (84%).
+              </p>
+
+              <dl class="work-meta">
+                <div>
+                  <dt>Metode Penelitian</dt>
+                  <dd>Campuran &amp; Analisa Deskriptif</dd>
+                </div>
+                <div>
+                  <dt>Responden</dt>
+                  <dd>50 Orang (Usia 17–50 Tahun)</dd>
+                </div>
+                <div>
+                  <dt>Anggota Kelompok</dt>
+                  <dd>7 Mahasiswa (termasuk Muhammad Nugra Rafa)</dd>
+                </div>
+              </dl>
+
+              <div class="work-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="openLightboxBtn">Lihat Ukuran Penuh</button>
+                <a href="assets/Blue%20Illustrated%20Support%20Local%20Products%20Infographic.pdf"
+                  download="Infografis-Persepsi-Rupiah.pdf" class="btn btn-secondary btn-sm">Unduh PDF Asli</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Karya 2: Video Podcast -->
+          <article class="work-card card reveal" data-work-type="podcast">
+            <div class="work-header">
+              <span class="work-badge badge-gold">Video Podcast</span>
+              <span class="work-week">Pertemuan 12 • Proyek Kelompok</span>
+            </div>
+
+            <div class="podcast-player-wrap">
+              <!-- Pemutar Video Podcast YouTube (Otomatis iframe di http/https, kartu pratinjau di file://) -->
+              <div class="video-stage" id="videoStage">
+                <a class="yt-fallback-card" href="https://youtu.be/7MV_2lO0d2E?si=uVFCwaHofpNbMIo7" target="_blank"
+                  rel="noopener noreferrer" aria-label="Putar Video Podcast di YouTube">
+                  <img src="https://i.ytimg.com/vi/7MV_2lO0d2E/hqdefault.jpg"
+                    onerror="this.onerror=null;this.src='assets/podcast-poster.svg';"
+                    alt="Thumbnail Video Podcast Kewarganegaraan" />
+                  <span class="yt-play-btn" aria-hidden="true"></span>
+                  <span class="yt-fallback-caption">Klik untuk Putar di YouTube</span>
+                </a>
+              </div>
+
+              <!-- Info Sumber Video & Pengganti Link Cepat -->
+              <div class="video-source-bar">
+                <span class="source-hint">Sumber aktif: <strong id="activeVideoLabel">YouTube
+                    (youtu.be/7MV_2lO0d2E)</strong></span>
+                <button type="button" class="text-btn" id="toggleEmbedHelper">Ganti Link YouTube</button>
+              </div>
+
+              <form class="embed-helper hidden" id="embedHelperForm">
+                <label for="youtubeUrlInput" class="sr-only">Tempel tautan YouTube video podcast</label>
+                <input type="url" id="youtubeUrlInput"
+                  placeholder="Tempel link YouTube (contoh: https://www.youtube.com/watch?v=...)" />
+                <button type="submit" class="btn btn-primary btn-sm">Muat Video</button>
+                <button type="button" class="btn btn-secondary btn-sm" id="resetVideoBtn">Reset</button>
+              </form>
+            </div>
+
+            <div class="work-body">
+              <h3>Episode 01: Demokrasi, Pemuda, &amp; Ruang Publik Digital</h3>
+              <p>
+                Diskusi berdurasi 18 menit yang membahas bagaimana mahasiswa dapat berpartisipasi secara sehat dalam isu
+                kebijakan publik, membedakan kritik konstruktif dengan disinformasi, serta merawat solidaritas di tengah
+                perbedaan pendapat.
+              </p>
+
+              <div class="podcast-segments">
+                <h4>Poin Pembahasan (Timestamp)</h4>
+                <ul>
+                  <li><span>00:00</span> Pembukaan &amp; konteks ruang publik digital mahasiswa</li>
+                  <li><span>04:15</span> Tantangan polarisasi opini dan algoritma media sosial</li>
+                  <li><span>10:30</span> Studi kasus advokasi kebijakan publik berbasis data</li>
+                  <li><span>15:20</span> Pesan penutup &amp; komitmen warga negara muda</li>
+                </ul>
+              </div>
+
+              <dl class="work-meta">
+                <div>
+                  <dt>Host &amp; Narasumber</dt>
+                  <dd>Muhammad Nugra Rafa &amp; Tim Kelompok</dd>
+                </div>
+                <div>
+                  <dt>Platform</dt>
+                  <dd>YouTube Video Podcast</dd>
+                </div>
+              </dl>
+
+              <div class="work-actions">
+                <a href="https://youtu.be/7MV_2lO0d2E?si=uVFCwaHofpNbMIo7" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm">Tonton di YouTube ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Karya 3: Laporan Penelitian -->
+          <article class="work-card card reveal" data-work-type="laporan">
+            <div class="work-header">
+              <span class="work-badge badge-slate">Laporan Penelitian</span>
+              <span class="work-week">45 Halaman • BAB I–III</span>
+            </div>
+
+            <div class="report-preview" id="reportTrigger" role="button" tabindex="0"
+              aria-label="Baca ringkasan laporan penelitian">
+              <div class="report-cover">
+                <span class="report-uni">PRADITA UNIVERSITY • KEWARGANEGARAAN</span>
+                <h4 class="report-cover-title">
+                  ANALISA PERSEPSI MASYARAKAT AKIBAT ANJLOKNYA NILAI RUPIAH DAN PENGARUHNYA TERHADAP KEPERCAYAAN KEPADA PEMERINTAHAN
+                </h4>
+                <div class="report-chapters">
+                  <span class="report-chapter-pill">BAB I Pendahuluan</span>
+                  <span class="report-chapter-pill">BAB II Hasil &amp; Pembahasan</span>
+                  <span class="report-chapter-pill">BAB III Kesimpulan</span>
+                  <span class="report-chapter-pill">Daftar Pustaka</span>
+                </div>
+              </div>
+              <div class="preview-overlay">
+                <span>Klik untuk Baca Ringkasan Laporan (45 Hal.)</span>
+              </div>
+            </div>
+
+            <div class="work-body">
+              <h3>Analisa Persepsi Masyarakat Akibat Anjloknya Nilai Rupiah &amp; Pengaruhnya Terhadap Kepercayaan Pada Pemerintahan</h3>
+              <p>
+                Laporan penelitian metode campuran (<em>mixed methods</em>) dengan pendekatan deskriptif melalui kuesioner Google Forms (15 Oktober – 16 November 2026) kepada 50 responden. Mengkaji dampak pelemahan rupiah terhadap inflasi, daya beli, serta tingkat kepercayaan publik menggunakan teori <em>Persepsi Publik</em>, <em>Public Trust</em>, dan <em>Kontrak Sosial</em>.
+              </p>
+
+              <dl class="work-meta">
+                <div>
+                  <dt>Instrumen</dt>
+                  <dd>15 Tertutup &amp; 5 Terbuka</dd>
+                </div>
+                <div>
+                  <dt>Sampel</dt>
+                  <dd>50 Responden (Purposive)</dd>
+                </div>
+                <div>
+                  <dt>Tim Penyusun</dt>
+                  <dd>7 Mahasiswa</dd>
+                </div>
+              </dl>
+
+              <div class="work-actions">
+                <button type="button" class="btn btn-primary btn-sm" id="openReportBtn">Baca Ringkasan Laporan</button>
+                <a href="assets/laporan-persepsi-rupiah.pdf" target="_blank" rel="noopener noreferrer"
+                  class="btn btn-secondary btn-sm hidden" id="reportPdfLink">Buka PDF Laporan ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Refleksi Keseluruhan -->
+    <section class="section" id="refleksi">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">05 / Sintesis Pembelajaran</span>
+          <h2 class="section-title">Refleksi Keseluruhan</h2>
+          <p class="section-desc">Pemaknaan pribadi atas seluruh proses perkuliahan Pendidikan Kewarganegaraan selama
+            satu semester.</p>
+        </div>
+
+        <div class="reflection-wrapper reveal">
+          <blockquote class="reflection-quote">
+            “Kewarganegaraan bukan sekadar status administratif di kartu identitas, melainkan kesadaran aktif untuk
+            terus menjaga keadilan, menghargai keberagaman, dan berkontribusi bagi kebaikan bersama.”
+          </blockquote>
+
+          <div class="reflection-grid">
+            <article class="reflection-card card">
+              <span class="ref-num">01</span>
+              <h3>Pergeseran Cara Pandang</h3>
+              <p>
+                Sebelum mengikuti perkuliahan ini, saya cenderung memandang Pendidikan Kewarganegaraan hanya sebagai
+                hafalan pasal konstitusi dan sejarah ketatanegaraan. Namun, melalui diskusi kasus di kelas serta
+                pembuatan infografis dan podcast, saya menyadari bahwa kewarganegaraan justru hadir dalam keputusan
+                sehari-hari: bagaimana kita bersikap adil, taat hukum, kritis terhadap informasi, dan menghargai hak
+                orang lain.
+              </p>
+            </article>
+
+            <article class="reflection-card card">
+              <span class="ref-num">02</span>
+              <h3>Relevansi di Era Digital</h3>
+              <p>
+                Sebagai mahasiswa di bidang teknologi, tantangan terbesar warga negara hari ini adalah menjaga nalar
+                publik di ruang siber. Materi tentang demokrasi Pancasila, HAM, dan ketahanan nasional memberi kerangka
+                etis yang jelas agar kemajuan teknologi tetap berpihak pada martabat manusia, persatuan bangsa, dan
+                transparansi tata kelola pemerintahan.
+              </p>
+            </article>
+
+            <article class="reflection-card card">
+              <span class="ref-num">03</span>
+              <h3>Komitmen Aksi Nyata</h3>
+              <p>
+                Ke depan, saya berkomitmen menerapkan sikap bela negara sesuai kapasitas keilmuan: membangun produk
+                digital yang inklusif, menyebarkan edukasi literasi media di lingkungan kampus, berpartisipasi dalam
+                forum musyawarah secara santun berbasis fakta, serta menjunjung integritas anti-korupsi mulai dari hal
+                sederhana di dunia akademik.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Portofolio Pendidikan Kewarganegaraan</strong>
+        <p>Disusun oleh Raka Pratama Wijaya (2405110042) • Tahun Akademik 2026/2027</p>
+      </div>
+      <a href="#top" class="back-to-top" id="backToTop">Kembali ke Atas ↑</a>
+    </div>
+  </footer>
+
+  <!-- Modal Detail Modul Mingguan -->
+  <div class="modal" id="moduleModal" role="dialog" aria-modal="true" aria-labelledby="modalModuleTitle" hidden>
+    <div class="modal-backdrop" data-close-modal="moduleModal"></div>
+    <div class="modal-dialog card">
+      <button type="button" class="modal-close" data-close-modal="moduleModal"
+        aria-label="Tutup detail modul">&times;</button>
+      <span class="work-badge badge-crimson" id="modalModuleWeek">Materi 01</span>
+      <h3 id="modalModuleTitle">Judul Materi</h3>
+      <div class="modal-section">
+        <h4>Tujuan Pembelajaran</h4>
+        <p id="modalModuleObjective"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Ringkasan Materi</h4>
+        <p id="modalModuleSummary"></p>
+      </div>
+      <div class="modal-section">
+        <h4>Poin Penting</h4>
+        <ul id="modalModulePoints"></ul>
+      </div>
+      <div class="modal-section modal-reflection-box">
+        <h4>Catatan Refleksi</h4>
+        <p id="modalModuleReflection"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Lightbox Infografis -->
+  <div class="modal" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="modal-backdrop" data-close-modal="lightboxModal"></div>
+    <div class="modal-dialog modal-dialog-wide card">
+      <button type="button" class="modal-close" data-close-modal="lightboxModal"
+        aria-label="Tutup pratinjau infografis">&times;</button>
+      <h3 id="lightboxTitle" class="lightbox-title">Infografis: Persepsi Masyarakat Terhadap Anjloknya Rupiah</h3>
+      <div class="lightbox-media">
+        <img src="assets/infografis-persepsi-rupiah.png"
+          onerror="this.onerror=null;this.src='assets/infografis-placeholder.svg';"
+          alt="Pratinjau penuh infografis persepsi masyarakat terhadap anjloknya rupiah" id="lightboxImg" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Ringkasan Laporan Penelitian -->
+  <div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle" hidden>
+    <div class="modal-backdrop" data-close-modal="reportModal"></div>
+    <div class="modal-dialog modal-dialog-wide card">
+      <button type="button" class="modal-close" data-close-modal="reportModal"
+        aria-label="Tutup ringkasan laporan">&times;</button>
+      <span class="work-badge badge-slate">Laporan Penelitian • 45 Halaman</span>
+      <h3 id="reportModalTitle">Analisa Persepsi Masyarakat Akibat Anjloknya Nilai Rupiah dan Pengaruhnya Terhadap Kepercayaan Kepada Pemerintahan</h3>
+      <p class="modal-phase">Universitas Pradita • Mata Kuliah Kewarganegaraan • Survei 50 Responden (15 Okt – 16 Nov 2026)</p>
+
+      <div class="modal-section">
+        <h4>Tim Penyusun (7 Mahasiswa)</h4>
+        <ul class="report-team-grid">
+          <li>Nayla Zahra <span>(2510102021)</span></li>
+          <li>Agrita Flora Lie <span>(2510102005)</span></li>
+          <li>Diffa Aji Saputri <span>(2510102003)</span></li>
+          <li>Pradama Reski Santoso <span>(2510102014)</span></li>
+          <li>Elisha Syalom Widiarto <span>(2510102015)</span></li>
+          <li>Kiyoshi Farrel Kumara <span>(2510102007)</span></li>
+          <li>Muhammad Nugra Rafa Frasetya <span>(2510102035)</span></li>
+        </ul>
+      </div>
+
+      <div class="modal-section">
+        <h4>Rumusan Masalah &amp; Metode Penelitian (BAB I)</h4>
+        <p>
+          Penelitian menggunakan metode campuran (<em>mixed methods</em>) deskriptif melalui kuesioner Google Forms dengan <em>purposive sampling</em> (15 pertanyaan tertutup skala Likert 1–5 dan 5 pertanyaan terbuka) untuk menjawab: (1) persepsi masyarakat terhadap pelemahan rupiah sehari-hari, (2) pengaruhnya pada kepercayaan terhadap kinerja pemerintah, dan (3) upaya yang diharapkan masyarakat.
+        </p>
+      </div>
+
+      <div class="modal-section">
+        <h4>Hasil Survei &amp; Pembahasan Utama (BAB II)</h4>
+        <div class="report-stats-row">
+          <div><strong>94%</strong><span>Mengetahui pelemahan nilai tukar rupiah</span></div>
+          <div><strong>80%</strong><span>Merasakan kenaikan harga kebutuhan pokok</span></div>
+          <div><strong>72%</strong><span>Mengalami penurunan daya beli</span></div>
+          <div><strong>76%</strong><span>Menilai pemerintah kurang mampu mengatasi dampak</span></div>
+          <div><strong>72%</strong><span>Menyatakan kepercayaan pada pemerintah menurun</span></div>
+          <div><strong>90%</strong><span>Mengharapkan pengendalian harga &amp; transparansi</span></div>
+        </div>
+        <ul>
+          <li><strong>Karakteristik Responden:</strong> Mayoritas berusia 17–20 tahun (46%) dan 21–25 tahun (32%), dengan pekerjaan terbanyak pelajar/mahasiswa (58%) dan karyawan swasta (26%).</li>
+          <li><strong>Sumber Informasi Utama:</strong> Instagram (56%), TikTok (54%), dan portal berita online (40%); sebanyak 76% responden menyatakan pemberitaan media meningkatkan kekhawatiran ekonomi.</li>
+          <li><strong>Analisis Kepercayaan Publik (Devine et al., 2025):</strong> Menyoroti tiga atribut utama—<em>Kompetensi</em> (56% meragukan stabilitas, 54% menilai kebijakan belum tepat), <em>Kebajikan</em> (84% berharap bantuan sosial tepat sasaran), dan <em>Integritas</em> (52% menilai belum cukup transparan, 70% meragukan kesesuaian informasi).</li>
+          <li><strong>Perspektif Kontrak Sosial:</strong> Keseimbangan hak dan kewajiban negara–warga sesuai UUD 1945 menuntut kebijakan ekonomi yang berpihak pada kesejahteraan rakyat serta partisipasi publik yang kritis dan konstruktif.</li>
+        </ul>
+      </div>
+
+      <div class="modal-section modal-reflection-box">
+        <h4>Kesimpulan (BAB III)</h4>
+        <p>
+          Pelemahan nilai rupiah dipersepsikan bukan sekadar persoalan pasar valuta, melainkan berdampak langsung pada kenaikan harga kebutuhan pokok dan penurunan daya beli, yang berkaitan dengan penilaian atas kompetensi, kepedulian, serta integritas pemerintah. Kepercayaan publik perlu dipulihkan melalui pengendalian harga pokok, transparansi informasi ekonomi, bantuan bagi kelompok terdampak, serta komunikasi publik yang responsif.
+        </p>
+      </div>
+
+      <div class="modal-section">
+        <h4>Struktur Daftar Isi Laporan</h4>
+        <ul>
+          <li><strong>BAB I Pendahuluan (Hal. 3–8):</strong> Latar Belakang, Landasan Teori (<em>Public Trust</em>, Persepsi Publik, Nilai Tukar &amp; Inflasi), Tinjauan Pustaka, Rumusan Masalah, Tujuan, &amp; Metode Penelitian.</li>
+          <li><strong>BAB II Hasil dan Pembahasan (Hal. 9–37):</strong> Proses Penelitian, Karakteristik Responden, 15 Pertanyaan Tertutup, 5 Pertanyaan Terbuka (R01–R50), Analisis Data, &amp; Refleksi Diri.</li>
+          <li><strong>BAB III Kesimpulan &amp; Daftar Pustaka (Hal. 38–45):</strong> Sintesis Temuan, Keterbatasan Deskriptif, &amp; 12 Rujukan Jurnal Ilmiah (2020–2026).</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

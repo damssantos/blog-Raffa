@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1120" width="800" height="1120">
+  <defs>
+    <linearGradient id="headerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b1520"/>
+      <stop offset="100%" stop-color="#b82432"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c89b3c"/>
+      <stop offset="100%" stop-color="#e3bc65"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="800" height="1120" fill="#faf7f2"/>
+
+  <!-- Top Header -->
+  <rect width="800" height="230" fill="url(#headerGrad)"/>
+  <circle cx="730" cy="50" r="110" fill="#ffffff" opacity="0.06"/>
+  <circle cx="60" cy="200" r="80" fill="#c89b3c" opacity="0.15"/>
+  <rect x="56" y="42" width="190" height="30" rx="15" fill="rgba(255,255,255,0.16)"/>
+  <text x="151" y="62" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" letter-spacing="1.4" fill="#ffffff">INFOGRAFIS KEWARGANEGARAAN</text>
+  <text x="56" y="122" font-family="Georgia, serif" font-size="38" font-weight="700" fill="#ffffff">Warga Negara Digital</text>
+  <text x="56" y="164" font-family="Georgia, serif" font-size="32" font-weight="400" fill="#f7e7c4">Cerdas, Kritis &amp; Beretika Pancasila</text>
+  <rect x="56" y="186" width="120" height="4" rx="2" fill="url(#goldGrad)"/>
+
+  <!-- Intro Band -->
+  <rect x="48" y="258" width="704" height="96" rx="14" fill="#ffffff" stroke="#e8dfd3" stroke-width="1.5"/>
+  <text x="74" y="292" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#8b1520">MENGAPA LITERASI KEWARGANEGARAAN DIGITAL PENTING?</text>
+  <text x="74" y="318" font-family="system-ui, sans-serif" font-size="14" fill="#444a57">Di era keterbukaan informasi, partisipasi sipil tidak hanya terjadi di ruang fisik,</text>
+  <text x="74" y="338" font-family="system-ui, sans-serif" font-size="14" fill="#444a57">melainkan juga di ruang siber melalui etika komunikasi, verifikasi fakta, dan persatuan.</text>
+
+  <!-- 3 Pillars -->
+  <text x="48" y="396" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#1a1d24">3 PILAR UTAMA KEWARGANEGARAAN DIGITAL</text>
+
+  <!-- Pillar 1 -->
+  <rect x="48" y="416" width="220" height="230" rx="16" fill="#ffffff" stroke="#e8dfd3" stroke-width="1.5"/>
+  <rect x="48" y="416" width="220" height="10" rx="5" fill="#8b1520"/>
+  <circle cx="94" cy="468" r="24" fill="#fbecee"/>
+  <text x="94" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#8b1520">01</text>
+  <text x="70" y="520" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1a1d24">Nalar Kritis &amp;</text>
+  <text x="70" y="542" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1a1d24">Anti-Hoaks</text>
+  <text x="70" y="574" font-family="system-ui, sans-serif" font-size="13" fill="#525866">Memverifikasi sumber</text>
+  <text x="70" y="594" font-family="system-ui, sans-serif" font-size="13" fill="#525866">sebelum menyebarkan</text>
+  <text x="70" y="614" font-family="system-ui, sans-serif" font-size="13" fill="#525866">isu publik dan politik.</text>
+
+  <!-- Pillar 2 -->
+  <rect x="290" y="416" width="220" height="230" rx="16" fill="#ffffff" stroke="#e8dfd3" stroke-width="1.5"/>
+  <rect x="290" y="416" width="220" height="10" rx="5" fill="#c89b3c"/>
+  <circle cx="336" cy="468" r="24" fill="#fbf4e2"/>
+  <text x="336" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#9b731d">02</text>
+  <text x="312" y="520" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1a1d24">Etika &amp; Adab</text>
+  <text x="312" y="542" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1a1d24">Berekspresi</text>
+  <text x="312" y="574" font-family="system-ui, sans-serif" font-size="13" fill="#525866">Menjunjung kebebasan</text>
+  <text x="312" y="594" font-family="system-ui, sans-serif" font-size="13" fill="#525866">berpendapat tanpa ujaran</text>
+  <text x="312" y="614" font-family="system-ui, sans-serif" font-size="13" fill="#525866">kebencian dan polarisasi.</text>
+
+  <!-- Pillar 3 -->
+  <rect x="532" y="416" width="220" height="230" rx="16" fill="#ffffff" stroke="#e8dfd3" stroke-width="1.5"/>
+  <rect x="532" y="416" width="220" height="10" rx="5" fill="#1f2430"/>
+  <circle cx="578" cy="468" r="24" fill="#edf0f5"/>
+  <text x="578" y="476" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#1f2430">03</text>
+  <text x="554" y="520" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1a1d24">Partisipasi &amp;</text>
+  <text x="554" y="542" font-family="system-ui, sans-serif" font-size="17" font-weight="700" fill="#1a1d24">Bela Negara</text>
+  <text x="554" y="574" font-family="system-ui, sans-serif" font-size="13" fill="#525866">Mengawal kebijakan</text>
+  <text x="554" y="594" font-family="system-ui, sans-serif" font-size="13" fill="#525866">publik serta menjaga</text>
+  <text x="554" y="614" font-family="system-ui, sans-serif" font-size="13" fill="#525866">kedaulatan data &amp; budaya.</text>
+
+  <!-- Data / Action Section -->
+  <rect x="48" y="676" width="704" height="316" rx="16" fill="#1a1d24"/>
+  <text x="78" y="718" font-family="system-ui, sans-serif" font-size="15" font-weight="700" letter-spacing="1" fill="#e3bc65">LANGKAH KONKRET MAHASISWA</text>
+
+  <rect x="78" y="744" width="306" height="96" rx="12" fill="#252a34"/>
+  <text x="98" y="776" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#ffffff">1. Saring Sebelum Sharing</text>
+  <text x="98" y="800" font-family="system-ui, sans-serif" font-size="13" fill="#b9c0ce">Cek silang berita melalui kanal resmi</text>
+  <text x="98" y="820" font-family="system-ui, sans-serif" font-size="13" fill="#b9c0ce">dan media kredibel sebelum dibagikan.</text>
+
+  <rect x="416" y="744" width="306" height="96" rx="12" fill="#252a34"/>
+  <text x="436" y="776" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#ffffff">2. Dialog Inklusif</text>
+  <text x="436" y="800" font-family="system-ui, sans-serif" font-size="13" fill="#b9c0ce">Mengedepankan argumen berbasis data</text>
+  <text x="436" y="820" font-family="system-ui, sans-serif" font-size="13" fill="#b9c0ce">dalam ruang diskusi lintas komunitas.</text>
+
+  <rect x="78" y="860" width="306" height="96" rx="12" fill="#252a34"/>
+  <text x="98" y="892" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#ffffff">3. Pelaporan Partisipatif</text>
+  <text x="98" y="916" font-family="system-ui, sans-serif" font-size="13" fill="#b9c0ce">Memanfaatkan kanal aduan publik</text>
+  <text x="98" y="936" font-family="system-ui, sans-serif" font-size="13" fill="#b9c0ce">secara konstruktif dan bertanggung jawab.</text>
+
+  <rect x="416" y="860" width="306" height="96" rx="12" fill="#252a34"/>
+  <text x="436" y="892" font-family="system-ui, sans-serif" font-size="15" font-weight="700" fill="#ffffff">4. Promosi Budaya Lokal</text>
+  <text x="436" y="916" font-family="system-ui, sans-serif" font-size="13" fill="#b9c0ce">Memperkuat identitas nasional lewat</text>
+  <text x="436" y="936" font-family="system-ui, sans-serif" font-size="13" fill="#b9c0ce">karya kreatif dan konten edukatif.</text>
+
+  <!-- Footer -->
+  <rect x="48" y="1020" width="704" height="58" rx="12" fill="#efe7dc"/>
+  <text x="74" y="1054" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#525866">Contoh Pratinjau Infografis • Ganti file ini di assets/infografis-contoh.svg atau ubah ke gambar tugas Anda</text>
+</svg>

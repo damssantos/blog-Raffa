@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3ece4"/>
+      <stop offset="100%" stop-color="#e5d8ca"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a61c28"/>
+      <stop offset="100%" stop-color="#7c121c"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="320" cy="80" r="65" fill="#c89b3c" opacity="0.16"/>
+  <circle cx="75" cy="325" r="90" fill="#a61c28" opacity="0.08"/>
+  <!-- Shoulders / Blazer -->
+  <path d="M72 400 C78 308 130 270 200 270 C270 270 322 308 328 400 Z" fill="#1f2430"/>
+  <path d="M168 272 L200 330 L232 272 Z" fill="#ffffff"/>
+  <path d="M192 288 L200 330 L208 288 L200 280 Z" fill="url(#accent)"/>
+  <!-- Neck & Head -->
+  <rect x="176" y="218" width="48" height="60" rx="22" fill="#e6b89c"/>
+  <ellipse cx="200" cy="174" rx="56" ry="66" fill="#f0c7ad"/>
+  <!-- Hair -->
+  <path d="M142 162 C142 114 170 96 202 96 C238 96 260 120 258 164 C252 138 232 126 200 126 C170 126 150 140 142 162 Z" fill="#1f2430"/>
+  <!-- Subtle facial features -->
+  <circle cx="180" cy="172" r="4" fill="#1f2430"/>
+  <circle cx="220" cy="172" r="4" fill="#1f2430"/>
+  <path d="M185 198 Q200 210 215 198" fill="none" stroke="#a86454" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Label -->
+  <rect x="108" y="346" width="184" height="32" rx="16" fill="rgba(255,255,255,0.92)"/>
+  <text x="200" y="367" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#1f2430">Ganti dengan Foto Anda</text>
+</svg>
